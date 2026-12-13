@@ -1,6 +1,18 @@
+import os
+import sys
+
+sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), "..")))
+
 from langchain_openai import ChatOpenAI
 from dotenv import load_dotenv
+
+from utils.langsmith_config import configure_langsmith
+
 load_dotenv()
+
+# Configure LangSmith before any LLM client is created so every call is traced.
+configure_langsmith()
+
 
 def pick_llm(level: str):
     """

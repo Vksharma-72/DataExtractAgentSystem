@@ -94,5 +94,5 @@ class ETLTools:
 
 if __name__ == "__main__":
     obj = ETLTools()
-    path = "/home/vk/Desktop/SuperProject /DataAIAgent/data/extract/extracted_data.csv"
+    path = "/home/vk/Desktop/SuperProject /DataAIAgent/data/extract/"
     print(obj.transform_load_context(path))
