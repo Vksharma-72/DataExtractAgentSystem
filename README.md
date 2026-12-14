@@ -247,6 +247,4 @@ Each run appears in LangSmith as `data-agent`, with child runs for every graph n
 
 ---
 
-## License
 
-Add your preferred license here (e.g. MIT) before publishing.
